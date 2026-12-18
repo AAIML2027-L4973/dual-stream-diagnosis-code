@@ -5,18 +5,25 @@ Cross-Attention in a Dual-Stream Deepfake Detector".
 
 ## Recompute the paper's statistics
 
-No GPU and no videos are needed. It takes about 30 minutes on a laptop. With Python 3.12:
+No GPU and no videos are needed. It takes about 30 minutes on a laptop. With Python 3.12, in a
+terminal:
 
 ```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements-analysis.txt
 ./reproduce.sh
 ```
 
+The first two lines create a separate Python environment in this folder, so that the packages do not
+touch the system Python. The package versions are pinned for Python 3.12. `reproduce.sh` is a Bash
+script and was tested on Linux; on Windows, use WSL.
+
 The script rebuilds the three-seed ensembles from the saved predictions, recomputes ROC-AUC, the
 cluster bootstrap intervals, the rank-based cluster permutation tests, and the Holm adjustment, and
 compares the results with the saved tables. Every table should print `MATCH`. It then writes the
-table rows and the figure data. The last three steps do the same for the test on manipulation types
-unseen in training.
+table rows and the figure data to `output/tables` and `output/figures`. The last three steps do the
+same for the test on manipulation types unseen in training.
 
 ## Contents
 
