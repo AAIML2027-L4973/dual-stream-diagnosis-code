@@ -1,0 +1,17 @@
+schema_version: 1
+model_id: standalone_swin_b_v001
+architecture: swin_b
+weight_enum: Swin_B_Weights.IMAGENET1K_V1
+checkpoint_sha256: 68c6b09e73c66f27db19af59df563497fac4fc7889e42d82a0858b32c451a893
+clip_length: 16
+input_size: [224, 224]
+input_layout: BTCHW
+input_normalization: configs/models/swin_b_backbone.yaml
+shared_cache_dtype: uint8
+clip_readout: mean_shared_binary_frame_logits
+loss: BCEWithLogitsLoss
+apply_sigmoid: false
+evaluation_unit: video
+video_aggregation: arithmetic_mean_clip_logits
+head_initialization: torch_nn_Linear_default_reset_parameters_seeded
+pretrained_discarded_keys: [head.weight, head.bias]

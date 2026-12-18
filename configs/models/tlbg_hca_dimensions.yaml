@@ -1,0 +1,23 @@
+schema_version: 1
+stage_channels: [128, 256, 512, 1024]
+stage_spatial_sides: [56, 28, 14, 7]
+stage_dimensions: [64, 128, 256, 256]
+spatial_time: 16
+video_time: 8
+canonical_layout: BDCHW
+depthwise_kernel: [2, 1, 1]
+depthwise_stride: [2, 1, 1]
+depthwise_groups: input_channel_count
+depthwise_bias: true
+spatial_projection_kernel: [1, 1, 1]
+video_projection_kernel: [1, 1, 1]
+projection_bias: true
+projections_shared: false
+initialization: seeded_torch_nn_Conv3d_default_reset_parameters
+initialization_scope: newly_constructed_adapter_modules_only_never_backbones
+window_size: 7
+tokens_per_window: 49
+attention_heads: [2, 4, 8, 8]
+attention_head_dimension: 32
+fusion_dropout: 0.10
+ffn_expansion: 4

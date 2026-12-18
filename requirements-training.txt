@@ -1,0 +1,11 @@
+# Environment used for training (Python 3.12, NVIDIA RTX 5090, CUDA 12.8 wheels)
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==17.0.0
+scipy==1.14.1
+av==12.3.0
+opencv-python-headless==4.10.0.84
+PyYAML==6.0.3
+optuna==4.0.0

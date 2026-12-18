@@ -1,0 +1,31 @@
+architecture: swin_b
+weight_enum: Swin_B_Weights.IMAGENET1K_V1
+url: https://download.pytorch.org/models/swin_b-68c6b09e.pth
+framework: torchvision
+framework_version: 0.17.2+cu121
+torch_version: 2.2.2+cu121
+source_release: v0.17.2
+pretraining: ImageNet-1K
+checkpoint_sha256: 68c6b09e73c66f27db19af59df563497fac4fc7889e42d82a0858b32c451a893
+mean:
+- 0.485
+- 0.456
+- 0.406
+std:
+- 0.229
+- 0.224
+- 0.225
+clip_length: 16
+input_size:
+- 224
+- 224
+cache_dtype: uint8
+color_space: RGB
+normalization: float32 / 255 then (x - mean) / std; no crop or resize
+project_layout: BTCHW
+native_layout: NCHW (B*T)
+stage_feature_indices:
+- 1
+- 3
+- 5
+- 7

@@ -1,0 +1,58 @@
+{
+  "optimizer": "AdamW",
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "loss": "BCEWithLogitsLoss",
+  "precision": "bfloat16",
+  "gradient_clip_norm": 1.0,
+  "effective_batch": 16,
+  "new_lr": 0.0001,
+  "backbone_lr": 1e-05,
+  "weight_decay": 0.05,
+  "warmup_fraction": 0.1,
+  "scheduler": "linear_warmup_cosine",
+  "max_epochs": 30,
+  "patience": 6,
+  "min_delta": 0.001,
+  "min_stop_epoch": 8,
+  "unfreeze_stage4_epoch": 4,
+  "unfreeze_stage3_epoch": 8,
+  "seed_slots": [
+    260901,
+    260902,
+    260903
+  ],
+  "selection": [
+    "roc_auc",
+    "pr_auc",
+    "negative_bce",
+    "negative_epoch"
+  ],
+  "weight_decay_exclusions": [
+    "bias",
+    "LayerNorm",
+    "scalar_gates"
+  ],
+  "sampler": "class_group_video_clip",
+  "epoch_size": "ceil(analyzed_training_videos/effective_batch)*effective_batch",
+  "augmentation": "configs/data/randaugment_v001.yaml",
+  "optimization_regimen": "fixed_no_bo",
+  "partition_access": [
+    "train",
+    "validation"
+  ],
+  "model": "video",
+  "condition": "celeb_df_v2",
+  "protocol_sha256": "2d4c611e9cde360f0a26c5e043911d008f4c89df0e67eec8ebff2bc5254b74c8",
+  "purpose": "principal",
+  "run_id": "principal_video_swin_b_celeb_df_v2_fixed_no_bo_s2_v002",
+  "seed": 260902,
+  "data_protocol": "recipe_v020",
+  "output_dir": "logs/training_v020/standalone_video_swin_b/celeb_df_v2/seed_2",
+  "checkpoint_dir": "checkpoints/training_v020/standalone_video_swin_b/celeb_df_v2/seed_2",
+  "base_config": "configs/training/fixed_no_bo/video_swin_b_celeb_df_v2.yaml",
+  "base_config_sha256": "3c654809e0a8071c6ed9226e182c499c822c1d9f9532e8f8efcd2f9d5051ad11"
+}

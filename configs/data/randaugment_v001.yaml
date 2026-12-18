@@ -1,0 +1,32 @@
+schema_version: 1
+policy_name: RandAugment
+enabled: true
+reachable_partitions: [train]
+constructor_rejects_partitions: [validation, test, transfer]
+num_operations: 2
+magnitude: 5
+magnitude_scale: [0, 10]
+operation_selection: uniform_without_replacement
+operation_probability_after_selection: 1.0
+operation_order: sampled_order
+seed_scope: explicit_per_clip
+reuse_one_plan_for_all_16_frames: true
+operation_set:
+  brightness: {factor_at_magnitude_5: [0.9, 1.1]}
+  contrast: {factor_at_magnitude_5: [0.875, 1.125]}
+  saturation: {factor_at_magnitude_5: [0.875, 1.125]}
+  gaussian_blur: {kernel: [3, 3], sigma_at_magnitude_5: 0.55}
+  gaussian_noise: {standard_deviation_uint8_at_magnitude_5: 2.0, reuse_same_noise_map_all_frames: true}
+  jpeg_compression: {quality_at_magnitude_5: 90, explicit_rgb_bgr_roundtrip: true}
+prohibited_operations:
+  - temporal_reverse
+  - frame_shuffle
+  - rotate
+  - shear
+  - perspective
+  - face_warp
+label_argument_in_policy_api: false
+same_distribution_for_authentic_and_manipulated: true
+input_output_contract: 16_frame_RGB_uint8
+audit_report: artifacts/pilots/phase22_randaugment_v001/operation_distribution_report.json
+

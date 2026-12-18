@@ -1,0 +1,12 @@
+schema_version: 1
+model_id: topology_nonattentive_stage_control_v001
+stage_dimensions: [64, 128, 256, 256]
+stage_representation: 256
+shared_with_full: [backbones, normalization, temporal_adapters, stream_projections, evidence, layer_norm, pooling, stage_projection, final_classifier]
+omitted_from_full: [bidirectional_cross_attention, gated_ffns, attention_gates, ffn_gates]
+evidence_order: [spatial, video, absolute_difference, elementwise_product]
+evidence_normalization_axis: concatenated_feature_dimension
+pooling_axes: [aligned_time, spatial_height, spatial_width]
+pooling_order: [mean, maximum]
+parameter_matched: false
+capacity_control_is_separate_phase34_graph: true

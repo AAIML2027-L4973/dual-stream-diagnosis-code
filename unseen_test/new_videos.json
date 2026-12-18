@@ -1,0 +1,3922 @@
+[
+{
+"file_id": "unseen_Face2Face_000_003",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/000_003.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:000-003"
+},
+{
+"file_id": "unseen_Face2Face_003_000",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/003_000.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:000-003"
+},
+{
+"file_id": "unseen_Face2Face_012_026",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/012_026.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:012-026"
+},
+{
+"file_id": "unseen_Face2Face_015_919",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/015_919.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:015-919"
+},
+{
+"file_id": "unseen_Face2Face_024_073",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/024_073.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:024-073"
+},
+{
+"file_id": "unseen_Face2Face_026_012",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/026_012.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:012-026"
+},
+{
+"file_id": "unseen_Face2Face_029_048",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/029_048.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:029-048"
+},
+{
+"file_id": "unseen_Face2Face_035_036",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/035_036.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:035-036"
+},
+{
+"file_id": "unseen_Face2Face_036_035",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/036_035.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:035-036"
+},
+{
+"file_id": "unseen_Face2Face_044_945",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/044_945.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:044-945"
+},
+{
+"file_id": "unseen_Face2Face_047_862",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/047_862.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:047-862"
+},
+{
+"file_id": "unseen_Face2Face_048_029",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/048_029.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:029-048"
+},
+{
+"file_id": "unseen_Face2Face_073_024",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/073_024.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:024-073"
+},
+{
+"file_id": "unseen_Face2Face_078_955",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/078_955.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:078-955"
+},
+{
+"file_id": "unseen_Face2Face_102_114",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/102_114.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:102-114"
+},
+{
+"file_id": "unseen_Face2Face_114_102",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/114_102.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:102-114"
+},
+{
+"file_id": "unseen_Face2Face_128_896",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/128_896.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:128-896"
+},
+{
+"file_id": "unseen_Face2Face_135_880",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/135_880.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:135-880"
+},
+{
+"file_id": "unseen_Face2Face_138_142",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/138_142.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:138-142"
+},
+{
+"file_id": "unseen_Face2Face_141_161",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/141_161.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:141-161"
+},
+{
+"file_id": "unseen_Face2Face_142_138",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/142_138.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:138-142"
+},
+{
+"file_id": "unseen_Face2Face_154_386",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/154_386.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:154-386"
+},
+{
+"file_id": "unseen_Face2Face_158_379",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/158_379.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:158-379"
+},
+{
+"file_id": "unseen_Face2Face_161_141",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/161_141.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:141-161"
+},
+{
+"file_id": "unseen_Face2Face_169_227",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/169_227.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:169-227"
+},
+{
+"file_id": "unseen_Face2Face_170_186",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/170_186.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:170-186"
+},
+{
+"file_id": "unseen_Face2Face_176_190",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/176_190.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:176-190"
+},
+{
+"file_id": "unseen_Face2Face_186_170",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/186_170.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:170-186"
+},
+{
+"file_id": "unseen_Face2Face_190_176",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/190_176.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:176-190"
+},
+{
+"file_id": "unseen_Face2Face_214_255",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/214_255.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:214-255"
+},
+{
+"file_id": "unseen_Face2Face_219_220",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/219_220.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:219-220"
+},
+{
+"file_id": "unseen_Face2Face_220_219",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/220_219.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:219-220"
+},
+{
+"file_id": "unseen_Face2Face_227_169",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/227_169.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:169-227"
+},
+{
+"file_id": "unseen_Face2Face_233_995",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/233_995.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:233-995"
+},
+{
+"file_id": "unseen_Face2Face_249_280",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/249_280.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:249-280"
+},
+{
+"file_id": "unseen_Face2Face_255_214",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/255_214.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:214-255"
+},
+{
+"file_id": "unseen_Face2Face_257_420",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/257_420.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:257-420"
+},
+{
+"file_id": "unseen_Face2Face_278_306",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/278_306.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:278-306"
+},
+{
+"file_id": "unseen_Face2Face_280_249",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/280_249.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:249-280"
+},
+{
+"file_id": "unseen_Face2Face_288_321",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/288_321.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:288-321"
+},
+{
+"file_id": "unseen_Face2Face_306_278",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/306_278.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:278-306"
+},
+{
+"file_id": "unseen_Face2Face_308_388",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/308_388.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:308-388"
+},
+{
+"file_id": "unseen_Face2Face_314_347",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/314_347.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:314-347"
+},
+{
+"file_id": "unseen_Face2Face_319_352",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/319_352.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:319-352"
+},
+{
+"file_id": "unseen_Face2Face_321_288",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/321_288.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:288-321"
+},
+{
+"file_id": "unseen_Face2Face_347_314",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/347_314.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:314-347"
+},
+{
+"file_id": "unseen_Face2Face_352_319",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/352_319.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:319-352"
+},
+{
+"file_id": "unseen_Face2Face_358_380",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/358_380.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:358-380"
+},
+{
+"file_id": "unseen_Face2Face_367_371",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/367_371.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:367-371"
+},
+{
+"file_id": "unseen_Face2Face_371_367",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/371_367.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:367-371"
+},
+{
+"file_id": "unseen_Face2Face_376_381",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/376_381.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:376-381"
+},
+{
+"file_id": "unseen_Face2Face_379_158",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/379_158.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:158-379"
+},
+{
+"file_id": "unseen_Face2Face_380_358",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/380_358.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:358-380"
+},
+{
+"file_id": "unseen_Face2Face_381_376",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/381_376.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:376-381"
+},
+{
+"file_id": "unseen_Face2Face_384_932",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/384_932.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:384-932"
+},
+{
+"file_id": "unseen_Face2Face_386_154",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/386_154.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:154-386"
+},
+{
+"file_id": "unseen_Face2Face_388_308",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/388_308.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:308-388"
+},
+{
+"file_id": "unseen_Face2Face_389_480",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/389_480.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:389-480"
+},
+{
+"file_id": "unseen_Face2Face_399_488",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/399_488.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:399-488"
+},
+{
+"file_id": "unseen_Face2Face_404_429",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/404_429.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:404-429"
+},
+{
+"file_id": "unseen_Face2Face_418_507",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/418_507.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:418-507"
+},
+{
+"file_id": "unseen_Face2Face_420_257",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/420_257.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:257-420"
+},
+{
+"file_id": "unseen_Face2Face_421_423",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/421_423.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:421-423"
+},
+{
+"file_id": "unseen_Face2Face_422_695",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/422_695.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:422-695"
+},
+{
+"file_id": "unseen_Face2Face_423_421",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/423_421.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:421-423"
+},
+{
+"file_id": "unseen_Face2Face_425_485",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/425_485.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:425-485"
+},
+{
+"file_id": "unseen_Face2Face_429_404",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/429_404.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:404-429"
+},
+{
+"file_id": "unseen_Face2Face_445_494",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/445_494.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:445-494"
+},
+{
+"file_id": "unseen_Face2Face_452_550",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/452_550.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:452-550"
+},
+{
+"file_id": "unseen_Face2Face_454_527",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/454_527.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:454-527"
+},
+{
+"file_id": "unseen_Face2Face_462_467",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/462_467.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:462-467"
+},
+{
+"file_id": "unseen_Face2Face_467_462",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/467_462.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:462-467"
+},
+{
+"file_id": "unseen_Face2Face_479_706",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/479_706.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:479-706"
+},
+{
+"file_id": "unseen_Face2Face_480_389",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/480_389.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:389-480"
+},
+{
+"file_id": "unseen_Face2Face_485_425",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/485_425.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:425-485"
+},
+{
+"file_id": "unseen_Face2Face_488_399",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/488_399.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:399-488"
+},
+{
+"file_id": "unseen_Face2Face_494_445",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/494_445.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:445-494"
+},
+{
+"file_id": "unseen_Face2Face_507_418",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/507_418.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:418-507"
+},
+{
+"file_id": "unseen_Face2Face_517_521",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/517_521.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:517-521"
+},
+{
+"file_id": "unseen_Face2Face_521_517",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/521_517.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:517-521"
+},
+{
+"file_id": "unseen_Face2Face_527_454",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/527_454.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:454-527"
+},
+{
+"file_id": "unseen_Face2Face_529_633",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/529_633.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:529-633"
+},
+{
+"file_id": "unseen_Face2Face_550_452",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/550_452.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:452-550"
+},
+{
+"file_id": "unseen_Face2Face_552_851",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/552_851.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:552-851"
+},
+{
+"file_id": "unseen_Face2Face_579_701",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/579_701.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:579-701"
+},
+{
+"file_id": "unseen_Face2Face_607_683",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/607_683.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:607-683"
+},
+{
+"file_id": "unseen_Face2Face_608_675",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/608_675.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:608-675"
+},
+{
+"file_id": "unseen_Face2Face_623_630",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/623_630.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:623-630"
+},
+{
+"file_id": "unseen_Face2Face_625_650",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/625_650.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:625-650"
+},
+{
+"file_id": "unseen_Face2Face_630_623",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/630_623.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:623-630"
+},
+{
+"file_id": "unseen_Face2Face_633_529",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/633_529.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:529-633"
+},
+{
+"file_id": "unseen_Face2Face_634_660",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/634_660.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:634-660"
+},
+{
+"file_id": "unseen_Face2Face_650_625",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/650_625.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:625-650"
+},
+{
+"file_id": "unseen_Face2Face_660_634",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/660_634.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:634-660"
+},
+{
+"file_id": "unseen_Face2Face_661_670",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/661_670.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:661-670"
+},
+{
+"file_id": "unseen_Face2Face_669_682",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/669_682.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:669-682"
+},
+{
+"file_id": "unseen_Face2Face_670_661",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/670_661.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:661-670"
+},
+{
+"file_id": "unseen_Face2Face_675_608",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/675_608.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:608-675"
+},
+{
+"file_id": "unseen_Face2Face_682_669",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/682_669.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:669-682"
+},
+{
+"file_id": "unseen_Face2Face_683_607",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/683_607.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:607-683"
+},
+{
+"file_id": "unseen_Face2Face_691_732",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/691_732.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:691-732"
+},
+{
+"file_id": "unseen_Face2Face_695_422",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/695_422.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:422-695"
+},
+{
+"file_id": "unseen_Face2Face_701_579",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/701_579.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:579-701"
+},
+{
+"file_id": "unseen_Face2Face_705_707",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/705_707.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:705-707"
+},
+{
+"file_id": "unseen_Face2Face_706_479",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/706_479.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:479-706"
+},
+{
+"file_id": "unseen_Face2Face_707_705",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/707_705.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:705-707"
+},
+{
+"file_id": "unseen_Face2Face_714_842",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/714_842.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:714-842"
+},
+{
+"file_id": "unseen_Face2Face_724_725",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/724_725.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:724-725"
+},
+{
+"file_id": "unseen_Face2Face_725_724",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/725_724.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:724-725"
+},
+{
+"file_id": "unseen_Face2Face_731_741",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/731_741.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:731-741"
+},
+{
+"file_id": "unseen_Face2Face_732_691",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/732_691.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:691-732"
+},
+{
+"file_id": "unseen_Face2Face_739_865",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/739_865.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:739-865"
+},
+{
+"file_id": "unseen_Face2Face_741_731",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/741_731.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:731-741"
+},
+{
+"file_id": "unseen_Face2Face_755_759",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/755_759.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:755-759"
+},
+{
+"file_id": "unseen_Face2Face_759_755",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/759_755.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:755-759"
+},
+{
+"file_id": "unseen_Face2Face_801_855",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/801_855.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:801-855"
+},
+{
+"file_id": "unseen_Face2Face_812_821",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/812_821.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:812-821"
+},
+{
+"file_id": "unseen_Face2Face_821_812",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/821_812.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:812-821"
+},
+{
+"file_id": "unseen_Face2Face_842_714",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/842_714.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:714-842"
+},
+{
+"file_id": "unseen_Face2Face_847_906",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/847_906.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:847-906"
+},
+{
+"file_id": "unseen_Face2Face_851_552",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/851_552.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:552-851"
+},
+{
+"file_id": "unseen_Face2Face_855_801",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/855_801.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:801-855"
+},
+{
+"file_id": "unseen_Face2Face_862_047",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/862_047.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:047-862"
+},
+{
+"file_id": "unseen_Face2Face_865_739",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/865_739.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:739-865"
+},
+{
+"file_id": "unseen_Face2Face_868_949",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/868_949.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:868-949"
+},
+{
+"file_id": "unseen_Face2Face_880_135",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/880_135.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:135-880"
+},
+{
+"file_id": "unseen_Face2Face_896_128",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/896_128.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:128-896"
+},
+{
+"file_id": "unseen_Face2Face_906_847",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/906_847.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:847-906"
+},
+{
+"file_id": "unseen_Face2Face_917_924",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/917_924.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:917-924"
+},
+{
+"file_id": "unseen_Face2Face_919_015",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/919_015.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:015-919"
+},
+{
+"file_id": "unseen_Face2Face_924_917",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/924_917.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:917-924"
+},
+{
+"file_id": "unseen_Face2Face_932_384",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/932_384.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:384-932"
+},
+{
+"file_id": "unseen_Face2Face_945_044",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/945_044.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:044-945"
+},
+{
+"file_id": "unseen_Face2Face_949_868",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/949_868.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:868-949"
+},
+{
+"file_id": "unseen_Face2Face_953_974",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/953_974.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:953-974"
+},
+{
+"file_id": "unseen_Face2Face_955_078",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/955_078.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:078-955"
+},
+{
+"file_id": "unseen_Face2Face_970_973",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/970_973.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:970-973"
+},
+{
+"file_id": "unseen_Face2Face_973_970",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/973_970.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:970-973"
+},
+{
+"file_id": "unseen_Face2Face_974_953",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/974_953.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:953-974"
+},
+{
+"file_id": "unseen_Face2Face_995_233",
+"relative_path": "FaceForensics++/manipulated_sequences/Face2Face/c23/videos/995_233.mp4",
+"label": 1,
+"kind": "Face2Face",
+"cluster": "ffpp_pair:233-995"
+},
+{
+"file_id": "unseen_FaceSwap_000_003",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/000_003.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:000-003"
+},
+{
+"file_id": "unseen_FaceSwap_003_000",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/003_000.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:000-003"
+},
+{
+"file_id": "unseen_FaceSwap_012_026",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/012_026.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:012-026"
+},
+{
+"file_id": "unseen_FaceSwap_015_919",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/015_919.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:015-919"
+},
+{
+"file_id": "unseen_FaceSwap_024_073",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/024_073.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:024-073"
+},
+{
+"file_id": "unseen_FaceSwap_026_012",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/026_012.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:012-026"
+},
+{
+"file_id": "unseen_FaceSwap_029_048",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/029_048.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:029-048"
+},
+{
+"file_id": "unseen_FaceSwap_035_036",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/035_036.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:035-036"
+},
+{
+"file_id": "unseen_FaceSwap_036_035",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/036_035.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:035-036"
+},
+{
+"file_id": "unseen_FaceSwap_044_945",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/044_945.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:044-945"
+},
+{
+"file_id": "unseen_FaceSwap_047_862",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/047_862.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:047-862"
+},
+{
+"file_id": "unseen_FaceSwap_048_029",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/048_029.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:029-048"
+},
+{
+"file_id": "unseen_FaceSwap_073_024",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/073_024.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:024-073"
+},
+{
+"file_id": "unseen_FaceSwap_078_955",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/078_955.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:078-955"
+},
+{
+"file_id": "unseen_FaceSwap_102_114",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/102_114.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:102-114"
+},
+{
+"file_id": "unseen_FaceSwap_114_102",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/114_102.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:102-114"
+},
+{
+"file_id": "unseen_FaceSwap_128_896",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/128_896.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:128-896"
+},
+{
+"file_id": "unseen_FaceSwap_135_880",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/135_880.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:135-880"
+},
+{
+"file_id": "unseen_FaceSwap_138_142",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/138_142.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:138-142"
+},
+{
+"file_id": "unseen_FaceSwap_141_161",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/141_161.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:141-161"
+},
+{
+"file_id": "unseen_FaceSwap_142_138",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/142_138.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:138-142"
+},
+{
+"file_id": "unseen_FaceSwap_154_386",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/154_386.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:154-386"
+},
+{
+"file_id": "unseen_FaceSwap_158_379",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/158_379.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:158-379"
+},
+{
+"file_id": "unseen_FaceSwap_161_141",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/161_141.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:141-161"
+},
+{
+"file_id": "unseen_FaceSwap_169_227",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/169_227.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:169-227"
+},
+{
+"file_id": "unseen_FaceSwap_170_186",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/170_186.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:170-186"
+},
+{
+"file_id": "unseen_FaceSwap_176_190",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/176_190.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:176-190"
+},
+{
+"file_id": "unseen_FaceSwap_186_170",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/186_170.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:170-186"
+},
+{
+"file_id": "unseen_FaceSwap_190_176",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/190_176.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:176-190"
+},
+{
+"file_id": "unseen_FaceSwap_214_255",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/214_255.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:214-255"
+},
+{
+"file_id": "unseen_FaceSwap_219_220",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/219_220.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:219-220"
+},
+{
+"file_id": "unseen_FaceSwap_220_219",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/220_219.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:219-220"
+},
+{
+"file_id": "unseen_FaceSwap_227_169",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/227_169.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:169-227"
+},
+{
+"file_id": "unseen_FaceSwap_233_995",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/233_995.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:233-995"
+},
+{
+"file_id": "unseen_FaceSwap_249_280",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/249_280.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:249-280"
+},
+{
+"file_id": "unseen_FaceSwap_255_214",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/255_214.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:214-255"
+},
+{
+"file_id": "unseen_FaceSwap_257_420",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/257_420.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:257-420"
+},
+{
+"file_id": "unseen_FaceSwap_278_306",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/278_306.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:278-306"
+},
+{
+"file_id": "unseen_FaceSwap_280_249",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/280_249.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:249-280"
+},
+{
+"file_id": "unseen_FaceSwap_288_321",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/288_321.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:288-321"
+},
+{
+"file_id": "unseen_FaceSwap_306_278",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/306_278.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:278-306"
+},
+{
+"file_id": "unseen_FaceSwap_308_388",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/308_388.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:308-388"
+},
+{
+"file_id": "unseen_FaceSwap_314_347",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/314_347.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:314-347"
+},
+{
+"file_id": "unseen_FaceSwap_319_352",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/319_352.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:319-352"
+},
+{
+"file_id": "unseen_FaceSwap_321_288",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/321_288.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:288-321"
+},
+{
+"file_id": "unseen_FaceSwap_347_314",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/347_314.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:314-347"
+},
+{
+"file_id": "unseen_FaceSwap_352_319",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/352_319.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:319-352"
+},
+{
+"file_id": "unseen_FaceSwap_358_380",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/358_380.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:358-380"
+},
+{
+"file_id": "unseen_FaceSwap_367_371",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/367_371.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:367-371"
+},
+{
+"file_id": "unseen_FaceSwap_371_367",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/371_367.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:367-371"
+},
+{
+"file_id": "unseen_FaceSwap_376_381",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/376_381.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:376-381"
+},
+{
+"file_id": "unseen_FaceSwap_379_158",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/379_158.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:158-379"
+},
+{
+"file_id": "unseen_FaceSwap_380_358",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/380_358.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:358-380"
+},
+{
+"file_id": "unseen_FaceSwap_381_376",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/381_376.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:376-381"
+},
+{
+"file_id": "unseen_FaceSwap_384_932",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/384_932.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:384-932"
+},
+{
+"file_id": "unseen_FaceSwap_386_154",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/386_154.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:154-386"
+},
+{
+"file_id": "unseen_FaceSwap_388_308",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/388_308.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:308-388"
+},
+{
+"file_id": "unseen_FaceSwap_389_480",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/389_480.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:389-480"
+},
+{
+"file_id": "unseen_FaceSwap_399_488",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/399_488.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:399-488"
+},
+{
+"file_id": "unseen_FaceSwap_404_429",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/404_429.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:404-429"
+},
+{
+"file_id": "unseen_FaceSwap_418_507",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/418_507.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:418-507"
+},
+{
+"file_id": "unseen_FaceSwap_420_257",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/420_257.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:257-420"
+},
+{
+"file_id": "unseen_FaceSwap_421_423",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/421_423.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:421-423"
+},
+{
+"file_id": "unseen_FaceSwap_422_695",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/422_695.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:422-695"
+},
+{
+"file_id": "unseen_FaceSwap_423_421",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/423_421.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:421-423"
+},
+{
+"file_id": "unseen_FaceSwap_425_485",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/425_485.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:425-485"
+},
+{
+"file_id": "unseen_FaceSwap_429_404",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/429_404.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:404-429"
+},
+{
+"file_id": "unseen_FaceSwap_445_494",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/445_494.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:445-494"
+},
+{
+"file_id": "unseen_FaceSwap_452_550",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/452_550.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:452-550"
+},
+{
+"file_id": "unseen_FaceSwap_454_527",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/454_527.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:454-527"
+},
+{
+"file_id": "unseen_FaceSwap_462_467",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/462_467.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:462-467"
+},
+{
+"file_id": "unseen_FaceSwap_467_462",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/467_462.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:462-467"
+},
+{
+"file_id": "unseen_FaceSwap_479_706",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/479_706.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:479-706"
+},
+{
+"file_id": "unseen_FaceSwap_480_389",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/480_389.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:389-480"
+},
+{
+"file_id": "unseen_FaceSwap_485_425",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/485_425.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:425-485"
+},
+{
+"file_id": "unseen_FaceSwap_488_399",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/488_399.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:399-488"
+},
+{
+"file_id": "unseen_FaceSwap_494_445",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/494_445.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:445-494"
+},
+{
+"file_id": "unseen_FaceSwap_507_418",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/507_418.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:418-507"
+},
+{
+"file_id": "unseen_FaceSwap_517_521",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/517_521.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:517-521"
+},
+{
+"file_id": "unseen_FaceSwap_521_517",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/521_517.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:517-521"
+},
+{
+"file_id": "unseen_FaceSwap_527_454",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/527_454.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:454-527"
+},
+{
+"file_id": "unseen_FaceSwap_529_633",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/529_633.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:529-633"
+},
+{
+"file_id": "unseen_FaceSwap_550_452",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/550_452.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:452-550"
+},
+{
+"file_id": "unseen_FaceSwap_552_851",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/552_851.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:552-851"
+},
+{
+"file_id": "unseen_FaceSwap_579_701",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/579_701.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:579-701"
+},
+{
+"file_id": "unseen_FaceSwap_607_683",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/607_683.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:607-683"
+},
+{
+"file_id": "unseen_FaceSwap_608_675",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/608_675.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:608-675"
+},
+{
+"file_id": "unseen_FaceSwap_623_630",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/623_630.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:623-630"
+},
+{
+"file_id": "unseen_FaceSwap_625_650",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/625_650.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:625-650"
+},
+{
+"file_id": "unseen_FaceSwap_630_623",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/630_623.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:623-630"
+},
+{
+"file_id": "unseen_FaceSwap_633_529",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/633_529.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:529-633"
+},
+{
+"file_id": "unseen_FaceSwap_634_660",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/634_660.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:634-660"
+},
+{
+"file_id": "unseen_FaceSwap_650_625",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/650_625.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:625-650"
+},
+{
+"file_id": "unseen_FaceSwap_660_634",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/660_634.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:634-660"
+},
+{
+"file_id": "unseen_FaceSwap_661_670",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/661_670.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:661-670"
+},
+{
+"file_id": "unseen_FaceSwap_669_682",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/669_682.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:669-682"
+},
+{
+"file_id": "unseen_FaceSwap_670_661",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/670_661.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:661-670"
+},
+{
+"file_id": "unseen_FaceSwap_675_608",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/675_608.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:608-675"
+},
+{
+"file_id": "unseen_FaceSwap_682_669",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/682_669.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:669-682"
+},
+{
+"file_id": "unseen_FaceSwap_683_607",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/683_607.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:607-683"
+},
+{
+"file_id": "unseen_FaceSwap_691_732",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/691_732.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:691-732"
+},
+{
+"file_id": "unseen_FaceSwap_695_422",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/695_422.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:422-695"
+},
+{
+"file_id": "unseen_FaceSwap_701_579",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/701_579.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:579-701"
+},
+{
+"file_id": "unseen_FaceSwap_705_707",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/705_707.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:705-707"
+},
+{
+"file_id": "unseen_FaceSwap_706_479",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/706_479.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:479-706"
+},
+{
+"file_id": "unseen_FaceSwap_707_705",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/707_705.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:705-707"
+},
+{
+"file_id": "unseen_FaceSwap_714_842",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/714_842.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:714-842"
+},
+{
+"file_id": "unseen_FaceSwap_724_725",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/724_725.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:724-725"
+},
+{
+"file_id": "unseen_FaceSwap_725_724",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/725_724.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:724-725"
+},
+{
+"file_id": "unseen_FaceSwap_731_741",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/731_741.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:731-741"
+},
+{
+"file_id": "unseen_FaceSwap_732_691",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/732_691.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:691-732"
+},
+{
+"file_id": "unseen_FaceSwap_739_865",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/739_865.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:739-865"
+},
+{
+"file_id": "unseen_FaceSwap_741_731",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/741_731.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:731-741"
+},
+{
+"file_id": "unseen_FaceSwap_755_759",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/755_759.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:755-759"
+},
+{
+"file_id": "unseen_FaceSwap_759_755",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/759_755.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:755-759"
+},
+{
+"file_id": "unseen_FaceSwap_801_855",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/801_855.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:801-855"
+},
+{
+"file_id": "unseen_FaceSwap_812_821",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/812_821.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:812-821"
+},
+{
+"file_id": "unseen_FaceSwap_821_812",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/821_812.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:812-821"
+},
+{
+"file_id": "unseen_FaceSwap_842_714",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/842_714.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:714-842"
+},
+{
+"file_id": "unseen_FaceSwap_847_906",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/847_906.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:847-906"
+},
+{
+"file_id": "unseen_FaceSwap_851_552",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/851_552.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:552-851"
+},
+{
+"file_id": "unseen_FaceSwap_855_801",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/855_801.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:801-855"
+},
+{
+"file_id": "unseen_FaceSwap_862_047",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/862_047.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:047-862"
+},
+{
+"file_id": "unseen_FaceSwap_865_739",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/865_739.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:739-865"
+},
+{
+"file_id": "unseen_FaceSwap_868_949",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/868_949.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:868-949"
+},
+{
+"file_id": "unseen_FaceSwap_880_135",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/880_135.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:135-880"
+},
+{
+"file_id": "unseen_FaceSwap_896_128",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/896_128.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:128-896"
+},
+{
+"file_id": "unseen_FaceSwap_906_847",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/906_847.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:847-906"
+},
+{
+"file_id": "unseen_FaceSwap_917_924",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/917_924.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:917-924"
+},
+{
+"file_id": "unseen_FaceSwap_919_015",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/919_015.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:015-919"
+},
+{
+"file_id": "unseen_FaceSwap_924_917",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/924_917.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:917-924"
+},
+{
+"file_id": "unseen_FaceSwap_932_384",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/932_384.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:384-932"
+},
+{
+"file_id": "unseen_FaceSwap_945_044",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/945_044.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:044-945"
+},
+{
+"file_id": "unseen_FaceSwap_949_868",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/949_868.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:868-949"
+},
+{
+"file_id": "unseen_FaceSwap_953_974",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/953_974.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:953-974"
+},
+{
+"file_id": "unseen_FaceSwap_955_078",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/955_078.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:078-955"
+},
+{
+"file_id": "unseen_FaceSwap_970_973",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/970_973.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:970-973"
+},
+{
+"file_id": "unseen_FaceSwap_973_970",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/973_970.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:970-973"
+},
+{
+"file_id": "unseen_FaceSwap_974_953",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/974_953.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:953-974"
+},
+{
+"file_id": "unseen_FaceSwap_995_233",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceSwap/c23/videos/995_233.mp4",
+"label": 1,
+"kind": "FaceSwap",
+"cluster": "ffpp_pair:233-995"
+},
+{
+"file_id": "unseen_NeuralTextures_000_003",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/000_003.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:000-003"
+},
+{
+"file_id": "unseen_NeuralTextures_003_000",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/003_000.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:000-003"
+},
+{
+"file_id": "unseen_NeuralTextures_012_026",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/012_026.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:012-026"
+},
+{
+"file_id": "unseen_NeuralTextures_015_919",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/015_919.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:015-919"
+},
+{
+"file_id": "unseen_NeuralTextures_024_073",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/024_073.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:024-073"
+},
+{
+"file_id": "unseen_NeuralTextures_026_012",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/026_012.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:012-026"
+},
+{
+"file_id": "unseen_NeuralTextures_029_048",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/029_048.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:029-048"
+},
+{
+"file_id": "unseen_NeuralTextures_035_036",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/035_036.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:035-036"
+},
+{
+"file_id": "unseen_NeuralTextures_036_035",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/036_035.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:035-036"
+},
+{
+"file_id": "unseen_NeuralTextures_044_945",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/044_945.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:044-945"
+},
+{
+"file_id": "unseen_NeuralTextures_047_862",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/047_862.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:047-862"
+},
+{
+"file_id": "unseen_NeuralTextures_048_029",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/048_029.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:029-048"
+},
+{
+"file_id": "unseen_NeuralTextures_073_024",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/073_024.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:024-073"
+},
+{
+"file_id": "unseen_NeuralTextures_078_955",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/078_955.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:078-955"
+},
+{
+"file_id": "unseen_NeuralTextures_102_114",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/102_114.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:102-114"
+},
+{
+"file_id": "unseen_NeuralTextures_114_102",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/114_102.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:102-114"
+},
+{
+"file_id": "unseen_NeuralTextures_128_896",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/128_896.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:128-896"
+},
+{
+"file_id": "unseen_NeuralTextures_135_880",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/135_880.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:135-880"
+},
+{
+"file_id": "unseen_NeuralTextures_138_142",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/138_142.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:138-142"
+},
+{
+"file_id": "unseen_NeuralTextures_141_161",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/141_161.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:141-161"
+},
+{
+"file_id": "unseen_NeuralTextures_142_138",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/142_138.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:138-142"
+},
+{
+"file_id": "unseen_NeuralTextures_154_386",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/154_386.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:154-386"
+},
+{
+"file_id": "unseen_NeuralTextures_158_379",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/158_379.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:158-379"
+},
+{
+"file_id": "unseen_NeuralTextures_161_141",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/161_141.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:141-161"
+},
+{
+"file_id": "unseen_NeuralTextures_169_227",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/169_227.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:169-227"
+},
+{
+"file_id": "unseen_NeuralTextures_170_186",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/170_186.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:170-186"
+},
+{
+"file_id": "unseen_NeuralTextures_176_190",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/176_190.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:176-190"
+},
+{
+"file_id": "unseen_NeuralTextures_186_170",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/186_170.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:170-186"
+},
+{
+"file_id": "unseen_NeuralTextures_190_176",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/190_176.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:176-190"
+},
+{
+"file_id": "unseen_NeuralTextures_214_255",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/214_255.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:214-255"
+},
+{
+"file_id": "unseen_NeuralTextures_219_220",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/219_220.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:219-220"
+},
+{
+"file_id": "unseen_NeuralTextures_220_219",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/220_219.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:219-220"
+},
+{
+"file_id": "unseen_NeuralTextures_227_169",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/227_169.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:169-227"
+},
+{
+"file_id": "unseen_NeuralTextures_233_995",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/233_995.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:233-995"
+},
+{
+"file_id": "unseen_NeuralTextures_249_280",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/249_280.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:249-280"
+},
+{
+"file_id": "unseen_NeuralTextures_255_214",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/255_214.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:214-255"
+},
+{
+"file_id": "unseen_NeuralTextures_257_420",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/257_420.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:257-420"
+},
+{
+"file_id": "unseen_NeuralTextures_278_306",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/278_306.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:278-306"
+},
+{
+"file_id": "unseen_NeuralTextures_280_249",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/280_249.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:249-280"
+},
+{
+"file_id": "unseen_NeuralTextures_288_321",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/288_321.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:288-321"
+},
+{
+"file_id": "unseen_NeuralTextures_306_278",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/306_278.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:278-306"
+},
+{
+"file_id": "unseen_NeuralTextures_308_388",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/308_388.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:308-388"
+},
+{
+"file_id": "unseen_NeuralTextures_314_347",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/314_347.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:314-347"
+},
+{
+"file_id": "unseen_NeuralTextures_319_352",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/319_352.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:319-352"
+},
+{
+"file_id": "unseen_NeuralTextures_321_288",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/321_288.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:288-321"
+},
+{
+"file_id": "unseen_NeuralTextures_347_314",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/347_314.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:314-347"
+},
+{
+"file_id": "unseen_NeuralTextures_352_319",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/352_319.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:319-352"
+},
+{
+"file_id": "unseen_NeuralTextures_358_380",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/358_380.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:358-380"
+},
+{
+"file_id": "unseen_NeuralTextures_367_371",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/367_371.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:367-371"
+},
+{
+"file_id": "unseen_NeuralTextures_371_367",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/371_367.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:367-371"
+},
+{
+"file_id": "unseen_NeuralTextures_376_381",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/376_381.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:376-381"
+},
+{
+"file_id": "unseen_NeuralTextures_379_158",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/379_158.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:158-379"
+},
+{
+"file_id": "unseen_NeuralTextures_380_358",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/380_358.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:358-380"
+},
+{
+"file_id": "unseen_NeuralTextures_381_376",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/381_376.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:376-381"
+},
+{
+"file_id": "unseen_NeuralTextures_384_932",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/384_932.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:384-932"
+},
+{
+"file_id": "unseen_NeuralTextures_386_154",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/386_154.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:154-386"
+},
+{
+"file_id": "unseen_NeuralTextures_388_308",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/388_308.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:308-388"
+},
+{
+"file_id": "unseen_NeuralTextures_389_480",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/389_480.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:389-480"
+},
+{
+"file_id": "unseen_NeuralTextures_399_488",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/399_488.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:399-488"
+},
+{
+"file_id": "unseen_NeuralTextures_404_429",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/404_429.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:404-429"
+},
+{
+"file_id": "unseen_NeuralTextures_418_507",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/418_507.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:418-507"
+},
+{
+"file_id": "unseen_NeuralTextures_420_257",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/420_257.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:257-420"
+},
+{
+"file_id": "unseen_NeuralTextures_421_423",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/421_423.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:421-423"
+},
+{
+"file_id": "unseen_NeuralTextures_422_695",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/422_695.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:422-695"
+},
+{
+"file_id": "unseen_NeuralTextures_423_421",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/423_421.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:421-423"
+},
+{
+"file_id": "unseen_NeuralTextures_425_485",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/425_485.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:425-485"
+},
+{
+"file_id": "unseen_NeuralTextures_429_404",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/429_404.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:404-429"
+},
+{
+"file_id": "unseen_NeuralTextures_445_494",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/445_494.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:445-494"
+},
+{
+"file_id": "unseen_NeuralTextures_452_550",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/452_550.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:452-550"
+},
+{
+"file_id": "unseen_NeuralTextures_454_527",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/454_527.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:454-527"
+},
+{
+"file_id": "unseen_NeuralTextures_462_467",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/462_467.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:462-467"
+},
+{
+"file_id": "unseen_NeuralTextures_467_462",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/467_462.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:462-467"
+},
+{
+"file_id": "unseen_NeuralTextures_479_706",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/479_706.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:479-706"
+},
+{
+"file_id": "unseen_NeuralTextures_480_389",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/480_389.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:389-480"
+},
+{
+"file_id": "unseen_NeuralTextures_485_425",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/485_425.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:425-485"
+},
+{
+"file_id": "unseen_NeuralTextures_488_399",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/488_399.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:399-488"
+},
+{
+"file_id": "unseen_NeuralTextures_494_445",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/494_445.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:445-494"
+},
+{
+"file_id": "unseen_NeuralTextures_507_418",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/507_418.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:418-507"
+},
+{
+"file_id": "unseen_NeuralTextures_517_521",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/517_521.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:517-521"
+},
+{
+"file_id": "unseen_NeuralTextures_521_517",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/521_517.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:517-521"
+},
+{
+"file_id": "unseen_NeuralTextures_527_454",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/527_454.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:454-527"
+},
+{
+"file_id": "unseen_NeuralTextures_529_633",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/529_633.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:529-633"
+},
+{
+"file_id": "unseen_NeuralTextures_550_452",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/550_452.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:452-550"
+},
+{
+"file_id": "unseen_NeuralTextures_552_851",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/552_851.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:552-851"
+},
+{
+"file_id": "unseen_NeuralTextures_579_701",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/579_701.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:579-701"
+},
+{
+"file_id": "unseen_NeuralTextures_607_683",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/607_683.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:607-683"
+},
+{
+"file_id": "unseen_NeuralTextures_608_675",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/608_675.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:608-675"
+},
+{
+"file_id": "unseen_NeuralTextures_623_630",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/623_630.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:623-630"
+},
+{
+"file_id": "unseen_NeuralTextures_625_650",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/625_650.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:625-650"
+},
+{
+"file_id": "unseen_NeuralTextures_630_623",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/630_623.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:623-630"
+},
+{
+"file_id": "unseen_NeuralTextures_633_529",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/633_529.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:529-633"
+},
+{
+"file_id": "unseen_NeuralTextures_634_660",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/634_660.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:634-660"
+},
+{
+"file_id": "unseen_NeuralTextures_650_625",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/650_625.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:625-650"
+},
+{
+"file_id": "unseen_NeuralTextures_660_634",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/660_634.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:634-660"
+},
+{
+"file_id": "unseen_NeuralTextures_661_670",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/661_670.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:661-670"
+},
+{
+"file_id": "unseen_NeuralTextures_669_682",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/669_682.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:669-682"
+},
+{
+"file_id": "unseen_NeuralTextures_670_661",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/670_661.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:661-670"
+},
+{
+"file_id": "unseen_NeuralTextures_675_608",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/675_608.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:608-675"
+},
+{
+"file_id": "unseen_NeuralTextures_682_669",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/682_669.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:669-682"
+},
+{
+"file_id": "unseen_NeuralTextures_683_607",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/683_607.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:607-683"
+},
+{
+"file_id": "unseen_NeuralTextures_691_732",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/691_732.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:691-732"
+},
+{
+"file_id": "unseen_NeuralTextures_695_422",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/695_422.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:422-695"
+},
+{
+"file_id": "unseen_NeuralTextures_701_579",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/701_579.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:579-701"
+},
+{
+"file_id": "unseen_NeuralTextures_705_707",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/705_707.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:705-707"
+},
+{
+"file_id": "unseen_NeuralTextures_706_479",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/706_479.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:479-706"
+},
+{
+"file_id": "unseen_NeuralTextures_707_705",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/707_705.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:705-707"
+},
+{
+"file_id": "unseen_NeuralTextures_714_842",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/714_842.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:714-842"
+},
+{
+"file_id": "unseen_NeuralTextures_724_725",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/724_725.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:724-725"
+},
+{
+"file_id": "unseen_NeuralTextures_725_724",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/725_724.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:724-725"
+},
+{
+"file_id": "unseen_NeuralTextures_731_741",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/731_741.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:731-741"
+},
+{
+"file_id": "unseen_NeuralTextures_732_691",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/732_691.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:691-732"
+},
+{
+"file_id": "unseen_NeuralTextures_739_865",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/739_865.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:739-865"
+},
+{
+"file_id": "unseen_NeuralTextures_741_731",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/741_731.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:731-741"
+},
+{
+"file_id": "unseen_NeuralTextures_755_759",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/755_759.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:755-759"
+},
+{
+"file_id": "unseen_NeuralTextures_759_755",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/759_755.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:755-759"
+},
+{
+"file_id": "unseen_NeuralTextures_801_855",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/801_855.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:801-855"
+},
+{
+"file_id": "unseen_NeuralTextures_812_821",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/812_821.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:812-821"
+},
+{
+"file_id": "unseen_NeuralTextures_821_812",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/821_812.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:812-821"
+},
+{
+"file_id": "unseen_NeuralTextures_842_714",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/842_714.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:714-842"
+},
+{
+"file_id": "unseen_NeuralTextures_847_906",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/847_906.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:847-906"
+},
+{
+"file_id": "unseen_NeuralTextures_851_552",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/851_552.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:552-851"
+},
+{
+"file_id": "unseen_NeuralTextures_855_801",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/855_801.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:801-855"
+},
+{
+"file_id": "unseen_NeuralTextures_862_047",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/862_047.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:047-862"
+},
+{
+"file_id": "unseen_NeuralTextures_865_739",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/865_739.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:739-865"
+},
+{
+"file_id": "unseen_NeuralTextures_868_949",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/868_949.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:868-949"
+},
+{
+"file_id": "unseen_NeuralTextures_880_135",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/880_135.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:135-880"
+},
+{
+"file_id": "unseen_NeuralTextures_896_128",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/896_128.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:128-896"
+},
+{
+"file_id": "unseen_NeuralTextures_906_847",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/906_847.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:847-906"
+},
+{
+"file_id": "unseen_NeuralTextures_917_924",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/917_924.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:917-924"
+},
+{
+"file_id": "unseen_NeuralTextures_919_015",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/919_015.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:015-919"
+},
+{
+"file_id": "unseen_NeuralTextures_924_917",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/924_917.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:917-924"
+},
+{
+"file_id": "unseen_NeuralTextures_932_384",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/932_384.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:384-932"
+},
+{
+"file_id": "unseen_NeuralTextures_945_044",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/945_044.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:044-945"
+},
+{
+"file_id": "unseen_NeuralTextures_949_868",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/949_868.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:868-949"
+},
+{
+"file_id": "unseen_NeuralTextures_953_974",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/953_974.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:953-974"
+},
+{
+"file_id": "unseen_NeuralTextures_955_078",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/955_078.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:078-955"
+},
+{
+"file_id": "unseen_NeuralTextures_970_973",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/970_973.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:970-973"
+},
+{
+"file_id": "unseen_NeuralTextures_973_970",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/973_970.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:970-973"
+},
+{
+"file_id": "unseen_NeuralTextures_974_953",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/974_953.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:953-974"
+},
+{
+"file_id": "unseen_NeuralTextures_995_233",
+"relative_path": "FaceForensics++/manipulated_sequences/NeuralTextures/c23/videos/995_233.mp4",
+"label": 1,
+"kind": "NeuralTextures",
+"cluster": "ffpp_pair:233-995"
+},
+{
+"file_id": "unseen_FaceShifter_000_003",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/000_003.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:000-003"
+},
+{
+"file_id": "unseen_FaceShifter_003_000",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/003_000.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:000-003"
+},
+{
+"file_id": "unseen_FaceShifter_012_026",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/012_026.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:012-026"
+},
+{
+"file_id": "unseen_FaceShifter_015_919",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/015_919.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:015-919"
+},
+{
+"file_id": "unseen_FaceShifter_024_073",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/024_073.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:024-073"
+},
+{
+"file_id": "unseen_FaceShifter_026_012",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/026_012.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:012-026"
+},
+{
+"file_id": "unseen_FaceShifter_029_048",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/029_048.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:029-048"
+},
+{
+"file_id": "unseen_FaceShifter_035_036",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/035_036.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:035-036"
+},
+{
+"file_id": "unseen_FaceShifter_036_035",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/036_035.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:035-036"
+},
+{
+"file_id": "unseen_FaceShifter_044_945",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/044_945.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:044-945"
+},
+{
+"file_id": "unseen_FaceShifter_047_862",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/047_862.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:047-862"
+},
+{
+"file_id": "unseen_FaceShifter_048_029",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/048_029.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:029-048"
+},
+{
+"file_id": "unseen_FaceShifter_073_024",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/073_024.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:024-073"
+},
+{
+"file_id": "unseen_FaceShifter_078_955",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/078_955.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:078-955"
+},
+{
+"file_id": "unseen_FaceShifter_102_114",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/102_114.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:102-114"
+},
+{
+"file_id": "unseen_FaceShifter_114_102",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/114_102.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:102-114"
+},
+{
+"file_id": "unseen_FaceShifter_128_896",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/128_896.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:128-896"
+},
+{
+"file_id": "unseen_FaceShifter_135_880",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/135_880.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:135-880"
+},
+{
+"file_id": "unseen_FaceShifter_138_142",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/138_142.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:138-142"
+},
+{
+"file_id": "unseen_FaceShifter_141_161",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/141_161.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:141-161"
+},
+{
+"file_id": "unseen_FaceShifter_142_138",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/142_138.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:138-142"
+},
+{
+"file_id": "unseen_FaceShifter_154_386",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/154_386.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:154-386"
+},
+{
+"file_id": "unseen_FaceShifter_158_379",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/158_379.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:158-379"
+},
+{
+"file_id": "unseen_FaceShifter_161_141",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/161_141.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:141-161"
+},
+{
+"file_id": "unseen_FaceShifter_169_227",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/169_227.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:169-227"
+},
+{
+"file_id": "unseen_FaceShifter_170_186",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/170_186.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:170-186"
+},
+{
+"file_id": "unseen_FaceShifter_176_190",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/176_190.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:176-190"
+},
+{
+"file_id": "unseen_FaceShifter_186_170",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/186_170.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:170-186"
+},
+{
+"file_id": "unseen_FaceShifter_190_176",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/190_176.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:176-190"
+},
+{
+"file_id": "unseen_FaceShifter_214_255",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/214_255.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:214-255"
+},
+{
+"file_id": "unseen_FaceShifter_219_220",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/219_220.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:219-220"
+},
+{
+"file_id": "unseen_FaceShifter_220_219",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/220_219.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:219-220"
+},
+{
+"file_id": "unseen_FaceShifter_227_169",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/227_169.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:169-227"
+},
+{
+"file_id": "unseen_FaceShifter_233_995",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/233_995.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:233-995"
+},
+{
+"file_id": "unseen_FaceShifter_249_280",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/249_280.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:249-280"
+},
+{
+"file_id": "unseen_FaceShifter_255_214",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/255_214.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:214-255"
+},
+{
+"file_id": "unseen_FaceShifter_257_420",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/257_420.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:257-420"
+},
+{
+"file_id": "unseen_FaceShifter_278_306",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/278_306.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:278-306"
+},
+{
+"file_id": "unseen_FaceShifter_280_249",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/280_249.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:249-280"
+},
+{
+"file_id": "unseen_FaceShifter_288_321",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/288_321.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:288-321"
+},
+{
+"file_id": "unseen_FaceShifter_306_278",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/306_278.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:278-306"
+},
+{
+"file_id": "unseen_FaceShifter_308_388",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/308_388.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:308-388"
+},
+{
+"file_id": "unseen_FaceShifter_314_347",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/314_347.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:314-347"
+},
+{
+"file_id": "unseen_FaceShifter_319_352",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/319_352.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:319-352"
+},
+{
+"file_id": "unseen_FaceShifter_321_288",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/321_288.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:288-321"
+},
+{
+"file_id": "unseen_FaceShifter_347_314",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/347_314.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:314-347"
+},
+{
+"file_id": "unseen_FaceShifter_352_319",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/352_319.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:319-352"
+},
+{
+"file_id": "unseen_FaceShifter_358_380",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/358_380.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:358-380"
+},
+{
+"file_id": "unseen_FaceShifter_367_371",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/367_371.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:367-371"
+},
+{
+"file_id": "unseen_FaceShifter_371_367",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/371_367.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:367-371"
+},
+{
+"file_id": "unseen_FaceShifter_376_381",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/376_381.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:376-381"
+},
+{
+"file_id": "unseen_FaceShifter_379_158",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/379_158.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:158-379"
+},
+{
+"file_id": "unseen_FaceShifter_380_358",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/380_358.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:358-380"
+},
+{
+"file_id": "unseen_FaceShifter_381_376",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/381_376.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:376-381"
+},
+{
+"file_id": "unseen_FaceShifter_384_932",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/384_932.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:384-932"
+},
+{
+"file_id": "unseen_FaceShifter_386_154",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/386_154.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:154-386"
+},
+{
+"file_id": "unseen_FaceShifter_388_308",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/388_308.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:308-388"
+},
+{
+"file_id": "unseen_FaceShifter_389_480",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/389_480.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:389-480"
+},
+{
+"file_id": "unseen_FaceShifter_399_488",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/399_488.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:399-488"
+},
+{
+"file_id": "unseen_FaceShifter_404_429",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/404_429.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:404-429"
+},
+{
+"file_id": "unseen_FaceShifter_418_507",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/418_507.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:418-507"
+},
+{
+"file_id": "unseen_FaceShifter_420_257",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/420_257.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:257-420"
+},
+{
+"file_id": "unseen_FaceShifter_421_423",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/421_423.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:421-423"
+},
+{
+"file_id": "unseen_FaceShifter_422_695",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/422_695.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:422-695"
+},
+{
+"file_id": "unseen_FaceShifter_423_421",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/423_421.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:421-423"
+},
+{
+"file_id": "unseen_FaceShifter_425_485",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/425_485.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:425-485"
+},
+{
+"file_id": "unseen_FaceShifter_429_404",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/429_404.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:404-429"
+},
+{
+"file_id": "unseen_FaceShifter_445_494",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/445_494.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:445-494"
+},
+{
+"file_id": "unseen_FaceShifter_452_550",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/452_550.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:452-550"
+},
+{
+"file_id": "unseen_FaceShifter_454_527",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/454_527.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:454-527"
+},
+{
+"file_id": "unseen_FaceShifter_462_467",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/462_467.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:462-467"
+},
+{
+"file_id": "unseen_FaceShifter_467_462",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/467_462.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:462-467"
+},
+{
+"file_id": "unseen_FaceShifter_479_706",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/479_706.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:479-706"
+},
+{
+"file_id": "unseen_FaceShifter_480_389",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/480_389.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:389-480"
+},
+{
+"file_id": "unseen_FaceShifter_485_425",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/485_425.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:425-485"
+},
+{
+"file_id": "unseen_FaceShifter_488_399",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/488_399.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:399-488"
+},
+{
+"file_id": "unseen_FaceShifter_494_445",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/494_445.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:445-494"
+},
+{
+"file_id": "unseen_FaceShifter_507_418",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/507_418.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:418-507"
+},
+{
+"file_id": "unseen_FaceShifter_517_521",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/517_521.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:517-521"
+},
+{
+"file_id": "unseen_FaceShifter_521_517",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/521_517.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:517-521"
+},
+{
+"file_id": "unseen_FaceShifter_527_454",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/527_454.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:454-527"
+},
+{
+"file_id": "unseen_FaceShifter_529_633",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/529_633.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:529-633"
+},
+{
+"file_id": "unseen_FaceShifter_550_452",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/550_452.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:452-550"
+},
+{
+"file_id": "unseen_FaceShifter_552_851",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/552_851.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:552-851"
+},
+{
+"file_id": "unseen_FaceShifter_579_701",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/579_701.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:579-701"
+},
+{
+"file_id": "unseen_FaceShifter_607_683",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/607_683.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:607-683"
+},
+{
+"file_id": "unseen_FaceShifter_608_675",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/608_675.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:608-675"
+},
+{
+"file_id": "unseen_FaceShifter_623_630",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/623_630.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:623-630"
+},
+{
+"file_id": "unseen_FaceShifter_625_650",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/625_650.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:625-650"
+},
+{
+"file_id": "unseen_FaceShifter_630_623",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/630_623.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:623-630"
+},
+{
+"file_id": "unseen_FaceShifter_633_529",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/633_529.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:529-633"
+},
+{
+"file_id": "unseen_FaceShifter_634_660",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/634_660.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:634-660"
+},
+{
+"file_id": "unseen_FaceShifter_650_625",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/650_625.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:625-650"
+},
+{
+"file_id": "unseen_FaceShifter_660_634",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/660_634.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:634-660"
+},
+{
+"file_id": "unseen_FaceShifter_661_670",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/661_670.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:661-670"
+},
+{
+"file_id": "unseen_FaceShifter_669_682",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/669_682.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:669-682"
+},
+{
+"file_id": "unseen_FaceShifter_670_661",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/670_661.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:661-670"
+},
+{
+"file_id": "unseen_FaceShifter_675_608",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/675_608.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:608-675"
+},
+{
+"file_id": "unseen_FaceShifter_682_669",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/682_669.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:669-682"
+},
+{
+"file_id": "unseen_FaceShifter_683_607",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/683_607.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:607-683"
+},
+{
+"file_id": "unseen_FaceShifter_691_732",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/691_732.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:691-732"
+},
+{
+"file_id": "unseen_FaceShifter_695_422",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/695_422.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:422-695"
+},
+{
+"file_id": "unseen_FaceShifter_701_579",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/701_579.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:579-701"
+},
+{
+"file_id": "unseen_FaceShifter_705_707",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/705_707.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:705-707"
+},
+{
+"file_id": "unseen_FaceShifter_706_479",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/706_479.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:479-706"
+},
+{
+"file_id": "unseen_FaceShifter_707_705",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/707_705.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:705-707"
+},
+{
+"file_id": "unseen_FaceShifter_714_842",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/714_842.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:714-842"
+},
+{
+"file_id": "unseen_FaceShifter_724_725",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/724_725.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:724-725"
+},
+{
+"file_id": "unseen_FaceShifter_725_724",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/725_724.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:724-725"
+},
+{
+"file_id": "unseen_FaceShifter_731_741",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/731_741.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:731-741"
+},
+{
+"file_id": "unseen_FaceShifter_732_691",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/732_691.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:691-732"
+},
+{
+"file_id": "unseen_FaceShifter_739_865",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/739_865.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:739-865"
+},
+{
+"file_id": "unseen_FaceShifter_741_731",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/741_731.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:731-741"
+},
+{
+"file_id": "unseen_FaceShifter_755_759",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/755_759.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:755-759"
+},
+{
+"file_id": "unseen_FaceShifter_759_755",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/759_755.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:755-759"
+},
+{
+"file_id": "unseen_FaceShifter_801_855",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/801_855.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:801-855"
+},
+{
+"file_id": "unseen_FaceShifter_812_821",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/812_821.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:812-821"
+},
+{
+"file_id": "unseen_FaceShifter_821_812",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/821_812.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:812-821"
+},
+{
+"file_id": "unseen_FaceShifter_842_714",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/842_714.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:714-842"
+},
+{
+"file_id": "unseen_FaceShifter_847_906",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/847_906.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:847-906"
+},
+{
+"file_id": "unseen_FaceShifter_851_552",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/851_552.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:552-851"
+},
+{
+"file_id": "unseen_FaceShifter_855_801",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/855_801.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:801-855"
+},
+{
+"file_id": "unseen_FaceShifter_862_047",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/862_047.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:047-862"
+},
+{
+"file_id": "unseen_FaceShifter_865_739",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/865_739.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:739-865"
+},
+{
+"file_id": "unseen_FaceShifter_868_949",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/868_949.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:868-949"
+},
+{
+"file_id": "unseen_FaceShifter_880_135",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/880_135.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:135-880"
+},
+{
+"file_id": "unseen_FaceShifter_896_128",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/896_128.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:128-896"
+},
+{
+"file_id": "unseen_FaceShifter_906_847",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/906_847.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:847-906"
+},
+{
+"file_id": "unseen_FaceShifter_917_924",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/917_924.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:917-924"
+},
+{
+"file_id": "unseen_FaceShifter_919_015",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/919_015.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:015-919"
+},
+{
+"file_id": "unseen_FaceShifter_924_917",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/924_917.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:917-924"
+},
+{
+"file_id": "unseen_FaceShifter_932_384",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/932_384.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:384-932"
+},
+{
+"file_id": "unseen_FaceShifter_945_044",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/945_044.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:044-945"
+},
+{
+"file_id": "unseen_FaceShifter_949_868",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/949_868.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:868-949"
+},
+{
+"file_id": "unseen_FaceShifter_953_974",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/953_974.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:953-974"
+},
+{
+"file_id": "unseen_FaceShifter_955_078",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/955_078.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:078-955"
+},
+{
+"file_id": "unseen_FaceShifter_970_973",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/970_973.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:970-973"
+},
+{
+"file_id": "unseen_FaceShifter_973_970",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/973_970.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:970-973"
+},
+{
+"file_id": "unseen_FaceShifter_974_953",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/974_953.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:953-974"
+},
+{
+"file_id": "unseen_FaceShifter_995_233",
+"relative_path": "FaceForensics++/manipulated_sequences/FaceShifter/c23/videos/995_233.mp4",
+"label": 1,
+"kind": "FaceShifter",
+"cluster": "ffpp_pair:233-995"
+}
+]

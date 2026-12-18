@@ -1,0 +1,31 @@
+architecture: video_swin_b
+weight_enum: Swin3D_B_Weights.KINETICS400_V1
+url: https://download.pytorch.org/models/swin3d_b_1k-24f7c7c6.pth
+framework: torchvision
+framework_version: 0.17.2+cu121
+torch_version: 2.2.2+cu121
+source_release: v0.17.2
+pretraining: ImageNet-1K initialization; Kinetics-400 training
+checkpoint_sha256: 24f7c7c6fd97dd52439d72c2208e0785081811389185a4781405b482404e4b9b
+mean:
+- 0.485
+- 0.456
+- 0.406
+std:
+- 0.229
+- 0.224
+- 0.225
+clip_length: 16
+input_size:
+- 224
+- 224
+cache_dtype: uint8
+color_space: RGB
+normalization: float32 / 255 then (x - mean) / std; no crop or resize
+project_layout: BTCHW
+native_layout: BCTHW
+stage_feature_indices:
+- 0
+- 2
+- 4
+- 6

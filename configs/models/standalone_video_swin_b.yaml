@@ -1,0 +1,17 @@
+schema_version: 1
+model_id: standalone_video_swin_b_v001
+architecture: video_swin_b
+weight_enum: Swin3D_B_Weights.KINETICS400_V1
+checkpoint_sha256: 24f7c7c6fd97dd52439d72c2208e0785081811389185a4781405b482404e4b9b
+clip_length: 16
+input_size: [224, 224]
+input_layout: BTCHW
+input_normalization: configs/models/video_swin_b_backbone.yaml
+shared_cache_dtype: uint8
+clip_readout: native_video_pool_binary_head
+loss: BCEWithLogitsLoss
+apply_sigmoid: false
+evaluation_unit: video
+video_aggregation: arithmetic_mean_clip_logits
+head_initialization: torch_nn_Linear_default_reset_parameters_seeded
+pretrained_discarded_keys: [head.weight, head.bias]

@@ -1,0 +1,27 @@
+schema_version: 1
+model_id: swinfusionpp_topology_control_v001
+mode: topology
+clip_length: 16
+video_depth: 8
+input_size: [224, 224]
+input_layout: BTCHW
+stage_dimensions: [64, 128, 256, 256]
+stage_representation: 256
+multiscale_dimension: 1024
+fusion_dropout: 0.10
+classifier_dropout: 0.30
+window_size: 7
+head_dimension: 32
+loss: BCEWithLogitsLoss
+apply_sigmoid: false
+evaluation_unit: video
+video_aggregation: arithmetic_mean_clip_logits
+shared_cache_dtype: uint8
+readout_only: true
+backbones:
+  swin_b:
+    weight_enum: Swin_B_Weights.IMAGENET1K_V1
+    checkpoint_sha256: 68c6b09e73c66f27db19af59df563497fac4fc7889e42d82a0858b32c451a893
+  video_swin_b:
+    weight_enum: Swin3D_B_Weights.KINETICS400_V1
+    checkpoint_sha256: 24f7c7c6fd97dd52439d72c2208e0785081811389185a4781405b482404e4b9b

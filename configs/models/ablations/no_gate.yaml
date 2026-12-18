@@ -1,0 +1,7 @@
+variant: no_gate
+definition: scripts/tier_b_v020.py
+definition_sha256: ba25c7d4f3a81e4a977e0da0bb9688d2abe04a594d43a481061c8c1870efc8d3
+base_model: configs/models/swinfusionpp_full.yaml
+changed_module_classes:
+- NoGateUpdates
+phase: 155

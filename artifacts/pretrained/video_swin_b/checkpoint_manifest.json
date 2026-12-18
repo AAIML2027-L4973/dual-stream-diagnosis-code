@@ -1,0 +1,40 @@
+{
+  "architecture": "video_swin_b",
+  "weight_enum": "Swin3D_B_Weights.KINETICS400_V1",
+  "url": "https://download.pytorch.org/models/swin3d_b_1k-24f7c7c6.pth",
+  "framework": "torchvision",
+  "framework_version": "0.17.2+cu121",
+  "torch_version": "2.2.2+cu121",
+  "source_release": "v0.17.2",
+  "pretraining": "ImageNet-1K initialization; Kinetics-400 training",
+  "filename": "swin3d_b_1k-24f7c7c6.pth",
+  "sha256": "24f7c7c6fd97dd52439d72c2208e0785081811389185a4781405b482404e4b9b",
+  "bytes": 381822027,
+  "retrieved_at_utc": "2026-09-18T06:14:33.329848+00:00",
+  "retrieval_timestamp_basis": "checkpoint file completion mtime retained across retry",
+  "official_sha256_prefix": "24f7c7c6",
+  "parameters": 88048984,
+  "provenance": {
+    "torchvision_LICENSE.txt": {
+      "url": "https://raw.githubusercontent.com/pytorch/vision/v0.17.2/LICENSE",
+      "sha256": "6502f676851cfe25f8af75531dfb32375b7325b73c37e7b43741fa422893e71d",
+      "bytes": 1517
+    },
+    "torchvision_models_notice.rst": {
+      "url": "https://raw.githubusercontent.com/pytorch/vision/v0.17.2/docs/source/models.rst",
+      "sha256": "6ed9b35d34f427f8dd37dee347b3af9588ac8e3af4e84b4033e2996d53ed9f66",
+      "bytes": 17460
+    },
+    "original_implementation_LICENSE.txt": {
+      "url": "https://raw.githubusercontent.com/SwinTransformer/Video-Swin-Transformer/master/LICENSE",
+      "sha256": "02c5c55e19772184872c6c455553b15e4acac4b3a757550e7374f47723868ce1",
+      "bytes": 11400
+    },
+    "torchvision_0_17_2_model_source.py": {
+      "installed_path": "site-packages/torchvision/models/video/swin_transformer.py",
+      "sha256": "dc63323c63de31cc09d69f531a245ba4894ff86ed0bff8d635b666a88c0c3720",
+      "release": "v0.17.2"
+    }
+  },
+  "license": "TorchVision code BSD-3-Clause; pretrained weights subject to dataset-derived terms; see retained notices"
+}

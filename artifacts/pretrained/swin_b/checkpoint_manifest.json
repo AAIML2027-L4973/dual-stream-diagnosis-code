@@ -1,0 +1,40 @@
+{
+  "architecture": "swin_b",
+  "weight_enum": "Swin_B_Weights.IMAGENET1K_V1",
+  "url": "https://download.pytorch.org/models/swin_b-68c6b09e.pth",
+  "framework": "torchvision",
+  "framework_version": "0.17.2+cu121",
+  "torch_version": "2.2.2+cu121",
+  "source_release": "v0.17.2",
+  "pretraining": "ImageNet-1K",
+  "filename": "swin_b-68c6b09e.pth",
+  "sha256": "68c6b09e73c66f27db19af59df563497fac4fc7889e42d82a0858b32c451a893",
+  "bytes": 351654207,
+  "retrieved_at_utc": "2026-09-18T06:12:37.989142+00:00",
+  "retrieval_timestamp_basis": "checkpoint file completion mtime retained across retry",
+  "official_sha256_prefix": "68c6b09e",
+  "parameters": 87768224,
+  "provenance": {
+    "torchvision_LICENSE.txt": {
+      "url": "https://raw.githubusercontent.com/pytorch/vision/v0.17.2/LICENSE",
+      "sha256": "6502f676851cfe25f8af75531dfb32375b7325b73c37e7b43741fa422893e71d",
+      "bytes": 1517
+    },
+    "torchvision_models_notice.rst": {
+      "url": "https://raw.githubusercontent.com/pytorch/vision/v0.17.2/docs/source/models.rst",
+      "sha256": "6ed9b35d34f427f8dd37dee347b3af9588ac8e3af4e84b4033e2996d53ed9f66",
+      "bytes": 17460
+    },
+    "original_implementation_LICENSE.txt": {
+      "url": "https://raw.githubusercontent.com/microsoft/Swin-Transformer/main/LICENSE",
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "bytes": 1141
+    },
+    "torchvision_0_17_2_model_source.py": {
+      "installed_path": "site-packages/torchvision/models/swin_transformer.py",
+      "sha256": "570be722659c8db95ab218f438e372703267224cfecd10e99b7eb9bff6b4fb3a",
+      "release": "v0.17.2"
+    }
+  },
+  "license": "TorchVision code BSD-3-Clause; pretrained weights subject to dataset-derived terms; see retained notices"
+}

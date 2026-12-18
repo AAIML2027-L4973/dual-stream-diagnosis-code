@@ -1,0 +1,6 @@
+# Trimmed to the one entry that src/swinfusionpp/models/full_model.py reads when it builds the capacity control.
+decisions:
+- id: D-42
+  title: Topology and capacity-matched controls
+  status: APPROVED
+  selected_option: aggregate_fusion_modules_parameter_and_clip_flop_tolerance_plus_minus_5_percent_excluding_shared_backbones
